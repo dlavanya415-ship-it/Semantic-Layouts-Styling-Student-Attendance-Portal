@@ -1,0 +1,27 @@
+{
+  "portalName": "Alderwood Attendance",
+  "academicTerm": "Fall 2026 Semester",
+  "datasetSize": 45000,
+  "defaultPageSize": 25,
+  "maxPageSize": 100,
+  "minPageSize": 10,
+  "maxQueryLength": 120,
+  "prngSeed": 2145000,
+  "performanceBudgetsMs": {
+    "seed": 1500,
+    "filter": 150,
+    "paginate": 20
+  },
+  "attendanceThresholds": {
+    "healthyRate": 90,
+    "warningRate": 80
+  },
+  "departments": [
+    "Computer Science",
+    "Applied Mathematics",
+    "Mechanical Engineering",
+    "Life Sciences",
+    "Economics",
+    "Architecture"
+  ]
+}

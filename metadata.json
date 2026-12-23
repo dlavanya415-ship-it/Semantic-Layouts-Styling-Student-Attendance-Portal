@@ -1,0 +1,6 @@
+{
+  "name": "Alderwood Attendance",
+  "description": "Semantic Student Attendance Portal seeding, validating, filtering, and paginating 45,000 student attendance records with measured performance budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
